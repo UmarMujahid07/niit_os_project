@@ -7,3 +7,5 @@ niit_os
 logs/*.log
 *.log
 summary.txt
+
+OS_OEL_REPORT.pdf

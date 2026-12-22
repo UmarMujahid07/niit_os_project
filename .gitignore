@@ -1,0 +1,9 @@
+# Compiled binary
+niit_os
+*.o
+*.out
+
+# Generated logs & run outputs (remove these lines if you want to keep sample outputs)
+logs/*.log
+*.log
+summary.txt
